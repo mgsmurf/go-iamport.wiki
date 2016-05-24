@@ -12,7 +12,6 @@
 
 * authenticate
   * POST /users/getToken
-
 * payments
   * GET /payments/{imp_uid}
   * GET /payments/find/{merchant_uid}
